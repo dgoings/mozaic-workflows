@@ -1,0 +1,62 @@
+icon = "bolt"
+color = "orange"
+
+not-tools = [
+  "remove",
+  "restore",
+  "import",
+  "panel",
+  "app",
+  "version",
+  "open-runs",
+  "held",
+  "terminal",
+  "run-terminal",
+  "open",
+  "draft-when",
+  "add-step",
+  "remove-step",
+  "request-choices",
+  "edit",
+  "opened",
+  "drafted",
+  "clock",
+  "noted-triggers",
+]
+
+[[tool]]
+function = "workflows"
+stream = "deckard:workflows"
+
+[[tool]]
+function = "runs"
+stream = "deckard:workflows"
+
+[[tool]]
+function = "save"
+stream = "deckard:workflows"
+
+[[tool]]
+function = "switch"
+stream = "deckard:workflows"
+
+[[tool]]
+function = "run-now"
+stream = "deckard:workflows"
+
+[[section]]
+id = "workflows"
+title = "Workflows"
+icon = "bolt"
+query = "app"
+opens = "panel"
+rail = "left"
+here = true
+
+[[tool]]
+function = "triggers"
+stream = "deckard:workflows"
+reads = true
+
+[settings]
+prompt-timeout-minutes = 30
